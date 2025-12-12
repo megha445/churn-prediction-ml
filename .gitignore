@@ -1,0 +1,97 @@
+# -------------------------
+# Python cache & artifacts
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual environment
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode settings
+.vscode/
+.history/
+
+# Mac & Windows system files
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Logs & temp files
+# -------------------------
+*.log
+*.tmp
+*.temp
+
+# -------------------------
+# Data Files (optional)
+# Keep your main dataset, ignore all others
+# -------------------------
+data/*.csv
+!data/telecom_churn.csv    # allow this file
+data/*.xlsx
+data/*.zip
+
+# If storing intermediate processed files:
+data/X_train_processed.csv
+data/X_test_processed.csv
+data/y_train.csv
+data/y_test.csv
+
+# -------------------------
+# Model files
+# -------------------------
+models/*.pkl
+models/*.h5
+models/*.joblib
+
+# -------------------------
+# Outputs / Reports
+# -------------------------
+reports/*.html
+reports/*.pdf
+
+# -------------------------
+# OS / Editor files
+# -------------------------
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# -------------------------
+# Jupyter Notebook
+# -------------------------
+# Ignore cell-output-heavy saved notebooks (optional)
+# Uncomment if needed
+# *.ipynb
+
+# -------------------------
+# Python dependency folders
+# -------------------------
+build/
+dist/
+*.egg-info/
+
+# -------------------------
+# IDE specific
+# -------------------------
+.idea/
+*.iml
+
+# -------------------------
+# Cache for Scikit-learn models
+# -------------------------
+joblib_cache/
+
+# -------------------------
+# Pickled objects (optional)
+# -------------------------
+*.pickle
+*.pkl
